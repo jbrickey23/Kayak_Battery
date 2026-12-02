@@ -28,6 +28,9 @@
 - Explore a **recessed battery cassette between the rails** so the 20mm rails overlap the cells' vertical packaging, instead of unnecessarily adding a 20mm height penalty. Cell compression self-contained independently of hull support.
 - Installation must work through smaller hatch; modular components/in-hull assembly may be necessary. Do not confuse a provisional floor footprint with uniform volume.
 
+## Enclosure status
+- User tabled enclosure architecture exploration on 2026-12-01. Three-piece base/wall/top, gasket compression, removable lid and in-hull service access are preserved as exploratory concepts in Design. No material, closure or IP rating selected. Sidio cases are not a verified fit. Broader battery engineering remains open; see TODO.
+
 ## Engineering process guardrails
 - Identify status explicitly: MEASURED, APPROVED DIRECTION, PROTOTYPE IDEA, VERIFIED, INSTALLED.
 - In particular, hypothetical 12-cell LF100LA/300Ah and 8-cell LF160/320Ah arrangements are *not* new goals.

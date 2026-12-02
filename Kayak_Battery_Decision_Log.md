@@ -1,6 +1,10 @@
 # Kayak_Battery — Decision Log
 Newest first. APPROVED design direction is NOT a fabricated or validated assembly.
 
+## KBAT-DEC-009 — Defer enclosure architecture exploration
+- **Status:** USER-PAUSED, 2026-12-01.
+- Preserve three-piece base/wall/top concept, removable gasketed lid and in-hull service-access investigation in Design. No material, closure, ingress rating or enclosure geometry selected. Revisit after cassette geometry and access requirements are established. Existing mechanical and electrical goals unchanged.
+
 ## KBAT-DEC-008 — Test a recessed cassette within longitudinal rails
 - **Status:** APPROVED INVESTIGATION.
 - Investigate positioning battery cell modules between/below 20x20 rails rather than on top; recover effective battery height. Do not infer a complete pack fits from loose cells alone.

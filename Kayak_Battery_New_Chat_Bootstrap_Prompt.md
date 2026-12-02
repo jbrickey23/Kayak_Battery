@@ -28,4 +28,6 @@ Do not prefer this copied prompt or old chat history over newer repository state
 
 **Process:** Separate MEASURED, DECIDED, PROPOSED, PROTOTYPED and VERIFIED. Do not quietly optimize for 12 cells or a particular vendor. When editing files, fetch their current content and SHA, reconcile approved changes, commit and verify. Use `KBAT-DEC-` and `KBAT-TODO-` IDs; newest decisions first. When a technical next step is clear and executable, do it rather than only suggesting it.
 
+**Deferred:** Enclosure architecture exploration is user-paused (2026-12-01); see Design and TODO for three-piece gasketed enclosure and service-access concepts. Do not resume this subtask without user direction. Required electrical/environmental safety work remains open.
+
 **Continue from:** Current TODO: physical 3D cavity gauge, padded hump-saddle prototype and retention mock-up, then actual cassette volume and full-system cell/module comparisons.

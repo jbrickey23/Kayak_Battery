@@ -23,6 +23,7 @@
 - **KBAT-TODO-000:** Goals, physical hull measurements, and agreed preliminary hull-supported/saddle alternatives documented from current discussion (CONCEPT ONLY, not fabrication).
 
 ## Deferred
+- **Enclosure architecture exploration (user-paused 2026-12-01):** Table the three-piece base/walls/removable gasketed-lid concept, including clips/captive fasteners and in-hull BMS service access. No enclosure configuration or material has been selected. Revisit after cassette geometry and service requirements are established; this does not pause the broader battery project or necessary electrical safety engineering.
 - Engineering for hypothetical future 24V/36V motor; do not change current 12V mechanical/electrical baseline.
 
 ## Next unused task ID
